@@ -1,0 +1,202 @@
+{
+  "heading": "G6Addition & Subtraction Of Like and Proper Fractions",
+  "topics": [
+    {
+      "heading": "Addition & Subtraction Of Like and Proper Fractions",
+      "questions": [
+{
+"questionNo":1,
+"question":["Add the fractions:", {"fraction":{"numerator":2,"denominator":6}}," + ", {"fraction":{"numerator":2,"denominator":6}}],
+"options":[
+{"fraction":{"whole":"","numerator":"4","denominator":"6"}},
+{"fraction":{"whole":"","numerator":"4","denominator":"12"}},
+{"fraction":{"whole":"","numerator":"2","denominator":"12"}},
+{"fraction":{"whole":"","numerator":"2","denominator":"6"}}
+],
+"answer":0
+},
+{
+"questionNo":2,
+"question":["Subtract the fractions:", {"fraction":{"numerator":7,"denominator":12}}," - ", {"fraction":{"numerator":6,"denominator":12}}],
+"options":[
+{"fraction":{"whole":"","numerator":"13","denominator":"12"}},
+{"fraction":{"whole":"","numerator":"1","denominator":"12"}},
+{"fraction":{"whole":"","numerator":"7","denominator":"12"}},
+{"fraction":{"whole":"","numerator":"6","denominator":"12"}}
+],
+"answer":1
+},
+{
+"questionNo":3,
+"question":["Aarav and Zoya saw this question in their math workbook:<br>Add four-sevenths and two-sevenths.<br>Aarav says the answer is 6/7.<br>Zoya says the answer is 6/14.<br>Who is correct?"],
+"options":[
+{"text":"Aarav"},
+{"text":"Zoya"}
+],
+"answer":0
+},
+{
+"questionNo":4,
+"question":["Diya and Arjun saw this question in their math workbook:<br>Add three-fourths and two-fourths.<br>Diya says the answer is 5/8.<br>Arjun says the answer is 5/4.<br>Who is correct?"],
+"options":[
+{"text":"Diya"},
+{"text":"Arjun"}
+],
+"answer":1
+},
+{
+"questionNo":5,
+"question":["Kabir and Anaya saw this question:<br>Subtract five-eighths from eight-eighths.<br>Kabir says the answer is 3/8.<br>Anaya says the answer is 3/16.<br>Who is correct?"],
+"options":[
+{"text":"Kabir"},
+{"text":"Anaya"}
+],
+"answer":0
+},
+{
+"questionNo":6,
+"question":["Ishan and Sara saw this question:<br>Subtract four-ninths from seven-ninths.<br>Ishan says the answer is 3/18.<br>Sara says the answer is 3/9.<br>Who is correct?"],
+"options":[
+{"text":"Ishan"},
+{"text":"Sara"}
+],
+"answer":1
+},
+{
+"questionNo":7,
+"question":["Write the missing number in the given blank<br>", {"fraction":{"numerator":"______","denominator":8}}, " + ", {"fraction":{"numerator":3,"denominator":8}}," = ", {"fraction":{"numerator":7,"denominator":8}}],
+"input":[""],
+"answer": ["4"]
+},
+{
+"questionNo":8,
+"question":["Write the missing number in the given blank<br>", {"fraction":{"numerator":10,"denominator":13}}, " - ", {"fraction":{"numerator":"______","denominator":13}}," = ", {"fraction":{"numerator":6,"denominator":13}}],
+"input":[""],
+"answer": ["4"]
+},
+{
+"questionNo":9,
+"question":["Find the sum:<br><img width='40%' src='./assests/images/question/5.png'>"],
+"options":[
+{"image": "./assests/images/option/6.png"},
+{"image": "./assests/images/option/7.png"}
+],
+"answer":1
+},
+{
+"questionNo":10,
+"question":["Find the difference: <br><img width='40%' src='./assests/images/question/8.png'>"],
+"options":[
+{"image": "./assests/images/option/9.png"},
+{"image": "./assests/images/option/10.png"}
+],
+"answer":0
+},
+{
+"questionNo":11,
+"question":["Find the difference:<br><img width='40%' src='./assests/images/question/11.png'>"],
+"options":[
+{"image": "./assests/images/option/12.png"},
+{"image": "./assests/images/option/13.png"}
+],
+"answer":0
+},
+{
+"questionNo":12,
+"question":["Meera says that when we subtract ", {"fraction":{"numerator":3,"denominator":4}}, " from ", {"fraction":{"whole": 3,"numerator":1,"denominator":4}}, ", the result is ", {"fraction":{"whole": 2,"numerator":1,"denominator":4}}, ".<br>Is she correct?"],
+"options":[
+{"text":"Yes"},
+{"text":"No"}
+],
+"answer":1
+},
+{
+"questionNo":13,
+"question":["Lucas says that when we subtract ", {"fraction":{"numerator":3,"denominator":5}}, " from ", {"fraction":{"whole": 5,"numerator":2,"denominator":5}}, ", the result is ", {"fraction":{"whole": 4,"numerator":4,"denominator":5}},".<br>Is he correct?"],
+"options":[
+{"text":"Yes"},
+{"text":"No"}
+],
+"answer":0
+},
+{
+"questionNo":14,
+"question":["What is the result when ", {"fraction":{"numerator":5,"denominator":6}}," is subtracted from 9?"],
+"options":[
+{"fraction":{"whole":"8","numerator":"1","denominator":"6"}},
+{"fraction":{"whole":"8","numerator":"5","denominator":"6"}},
+{"fraction":{"whole":"9","numerator":"1","denominator":"6"}},
+{"fraction":{"whole":"7","numerator":"5","denominator":"6"}}
+],
+"answer":0
+},
+{
+"questionNo":15,
+"question":["What is the result when ", {"fraction":{"numerator":3,"denominator":5}}," is subtracted from 5?"],
+"options":[
+{"fraction":{"whole":"5","numerator":"2","denominator":"5"}},
+{"fraction":{"whole":"4","numerator":"3","denominator":"5"}},
+{"fraction":{"whole":"4","numerator":"2","denominator":"5"}},
+{"fraction":{"whole":"3","numerator":"3","denominator":"5"}}
+],
+"answer":2
+},
+{
+"questionNo":16,
+"question":[" Lina says that when we add ", {"fraction":{"whole": 3,"numerator":2,"denominator":3}}," and ", {"fraction":{"numerator":1,"denominator":3}},", the result is ", {"fraction":{"whole": 3,"numerator":1,"denominator":3}},".<br>Is she correct?"],
+"options":[
+{"text":"Yes"},
+{"text":"No"}
+],
+"answer":1
+},
+{
+"questionNo":17,
+"question":["Daniel says that when we subtract ", {"fraction":{"numerator":2,"denominator":5}}," from ", {"fraction":{"whole": 4,"numerator":4,"denominator":5}},", the result is ", {"fraction":{"whole": 4,"numerator":2,"denominator":5}},".<br>Is he correct?"],
+"options":[
+{"text":"Yes"},
+{"text":"No"}
+],
+"answer":0
+},
+{
+"questionNo":18,
+"question":["The sum of ", {"fraction":{"numerator":3,"denominator":6}}," and ", {"fraction":{"numerator":2,"denominator":6}}," is:<br>", {"fraction":{"numerator":"______","denominator":"______"}}],
+"input":["",""],
+"answer": ["5","6"]
+},
+{
+"questionNo":19,
+"question":["The difference between ", {"fraction":{"numerator":8,"denominator":12}}," and ", {"fraction":{"numerator":5,"denominator":12}}," is:<br>", {"fraction":{"numerator":"______","denominator":"______"}}],
+"input":["",""],
+"answer": ["3","12"]
+},
+{
+"questionNo":20,
+"question":["Complete the pattern:<br>", {"fraction":{"numerator":1,"denominator":6}},",", {"fraction":{"numerator":2,"denominator":6}},",", {"fraction":{"numerator":3,"denominator":6}},",", {"fraction":{"numerator":"______","denominator":"______"}},",", {"fraction":{"numerator":"______","denominator":"______"}},",", {"fraction":{"numerator":6,"denominator":6}}],
+"input":["","","",""],
+"answer": ["4","6","5","6"]
+},
+{
+"questionNo":21,
+"question":["Complete the pattern:<br>", {"fraction":{"numerator":9,"denominator":10}},",", {"fraction":{"numerator":8,"denominator":10}},",", {"fraction":{"numerator":"______","denominator":"______"}},",", {"fraction":{"numerator":"______","denominator":"______"}},",", {"fraction":{"numerator":5,"denominator":10}}],
+"input":["","","",""],
+"answer": ["7","10","6","10"]
+},
+{
+"questionNo":22,
+"question":["Complete the pattern:<br>", {"fraction":{"numerator":3,"denominator":10}},",", {"fraction":{"numerator":5,"denominator":10}},",", {"fraction":{"numerator":"______","denominator":"______"}},",", {"fraction":{"numerator":"______","denominator":"______"}}],
+"input":["","","",""],
+"answer": ["7","10","9","10"]
+},
+{
+"questionNo":23,
+"question":["Complete the pattern:<br>", {"fraction":{"numerator":8,"denominator":11}},",", {"fraction":{"numerator":"______","denominator":"______"}},",", {"fraction":{"numerator":6,"denominator":11}},",", {"fraction":{"numerator":"______","denominator":"______"}},",", {"fraction":{"numerator":4,"denominator":11}}],
+"input":["","","",""],
+"answer": ["7","11","5","11"]
+}
+]
+
+    }
+  ]
+}
